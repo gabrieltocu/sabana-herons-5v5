@@ -1,0 +1,11 @@
+id = "co.edu.unisabana.rival5v5"
+version = "1.0.0"
+name = { en = "BoosterBaseline5v5", zh = "BoosterBaseline5v5" }
+logo = "/res/logo.png"
+description = "Booster soccer_sim baseline strategy as sparring rival (SabanaHerons2 workspace)"
+entry = "src/main.py:SoccerSimAgent"
+debuggable = true
+
+[requirements]
+min_api_level = 10700
+models = [ "Booster T1", "Booster K1" ]

@@ -1,0 +1,11 @@
+id = "co.edu.unisabana.sabanaherons5v5"
+version = "2.0.0"
+name = { en = "SabanaHerons5v5", zh = "SabanaHerons5v5" }
+logo = "/res/logo.png"
+description = "5 vs 5 match in one agent: Sabana Herons v2 (robot1-5) vs Booster template or Sabana mirror (robot6-10); scene football_5v5_K1; official HSL GameController support"
+entry = "src/match5v5.py:Sabana5v5Agent"
+debuggable = true
+
+[requirements]
+min_api_level = 10700
+models = [ "Booster T1", "Booster K1" ]
